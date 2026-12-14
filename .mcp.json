@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "lvkit": { "type": "stdio", "command": "lvkit-mcp", "args": [], "env": {} }
+  }
+}
